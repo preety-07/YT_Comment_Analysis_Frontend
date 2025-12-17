@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Sentiment Analysis",
+  "version": "1.0",
+  "description": "Analyzes YouTube video comments for sentiment.",
+  "action": {
+    "default_popup": "popup.html",
+  "content_scripts": [
+        {
+            "matches": [
+                "http://localhost:5000/*",
+                "http://127.0.0.1/*",
+                "https://www.googleapis.com/*"
+            ]
+        }
+      ]
+  },
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting"
+
+  ]
+}
